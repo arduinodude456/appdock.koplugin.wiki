@@ -14,4 +14,3 @@
 ***
 ## Genug der Vorrede - Die Features stehen im README.
 ***
-[AppDock installieren](/install)
