@@ -1,4 +1,4 @@
-## This is the German desc.! For english, read [this](GitHub.com/arduinodude456/appdock//README_EN.md)
+## This is the German desc.! For english, read [this](https://github.com/arduinodude456/appdock.koplugin/wiki/English-%E2%80%90-AppDock-Wiki)
 ***
 
 # AppDock Wiki
