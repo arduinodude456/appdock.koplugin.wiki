@@ -11,4 +11,4 @@ The AppDock homescreen is made up of three groups:
 1. Long-press an app or click "edit" at the top right
 2. long-press an app to remove it or to add another app/widget
 3. Drag apps to reorder
-
+<img width="2160" height="3840" alt="75178" src="https://github.com/user-attachments/assets/776a9eaa-0f40-436e-8f9a-e864d719234a" />
