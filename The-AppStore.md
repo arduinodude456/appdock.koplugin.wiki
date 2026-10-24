@@ -6,6 +6,8 @@ It is separated into 5 sections/tabs:
 * Widgets
 * Designs
 * Sleepscreens
+<img width="1600" height="2560" alt="75160" src="https://github.com/user-attachments/assets/10bc66ee-f7f7-43db-8dfd-3066699f7a85" />
+
 ***
 ## Apps
 These are the DApps, like Minecraft or Calendar
@@ -20,12 +22,15 @@ Designs change...
 * The shape of App Logos
 * The UI colors
 * The style and shape of buttons etc...
+<img width="1600" height="2560" alt="75163" src="https://github.com/user-attachments/assets/6853ee82-047f-4979-9eb3-b239f94a540e" />
+<img width="1600" height="2560" alt="75164" src="https://github.com/user-attachments/assets/d6c4e578-ab95-4b78-8afb-23987f8e7283" />
+
 ## Sleepscreens 
 For further information read ->Sleepscreens 
 
 ***
 
 # Recommendation
-It is hardly recommended to install
+It is recommended to install
 1. The DockUpdate app to update AppDock on a safe way
 2. The DChat App if you dont want to create GitHub issues or if you want to DM your friends from your eReader
