@@ -1,4 +1,7 @@
+
 # The AppDock homescreen (DockHome)
+
+<img width="2560" height="1600" alt="75153" src="https://github.com/user-attachments/assets/a3c4f341-94a4-467e-bece-967a044c9399" />
 The AppDock homescreen is made up of three groups:
 * Widget group: All widgets at the very top of the page
 * Pinned Apps: A multi-paged grid with your pinned apps/DApps/plugins
