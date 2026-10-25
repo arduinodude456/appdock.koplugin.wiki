@@ -6,14 +6,14 @@ It is separated into 5 sections/tabs:
 * Widgets
 * Designs
 * Sleepscreens
-<img width="2560" height="1600" alt="75249" src="https://github.com/user-attachments/assets/44300c9c-2d8c-412c-b5e0-769591ba50d4" />
+<img width="256" height="160" alt="75249" src="https://github.com/user-attachments/assets/44300c9c-2d8c-412c-b5e0-769591ba50d4" />
 
 
 ***
 ## Apps
 These are the DApps, like Minecraft or Calendar
 After installing, you have to add them to the Homescreen tonaccess them. Read ->Homescreen
-<img width="2560" height="1600" alt="75250" src="https://github.com/user-attachments/assets/2dab4f02-ab01-48a7-9d62-e407ee28c03f" />
+<img width="256" height="160" alt="75250" src="https://github.com/user-attachments/assets/2dab4f02-ab01-48a7-9d62-e407ee28c03f" />
 
 
 ## Widgets
