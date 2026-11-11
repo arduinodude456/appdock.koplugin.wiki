@@ -4,7 +4,9 @@ Settings is seperated into 5 main categorys, so this page also is.
 
 A little page where you can just set up WiFi and Bluetooth.
 **NOTE: Bluetooth only works on Kobo. If you want to use Bluetooth, for example, on a Kindle, just install a third-party Bluetooth plugin.**
-<img width="1600" height="2560" alt="75169" src="https://github.com/user-attachments/assets/f1e58d2e-c8b9-4063-959a-17a6a3fc4162" />
+
+<img width="800" height="1280" alt="88551" src="https://github.com/user-attachments/assets/03ee8b8b-de93-48f6-b0c4-82bba0a72a9b" />
+
 
 ***
 
