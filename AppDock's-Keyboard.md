@@ -8,9 +8,14 @@ These are the features:
 * Huge emoji page
 * Fast instant-preview
 * Autocomplete suggestions
+## Swipe-to-tipe
+"Adapted" from GBoard, this feature allows you to move your finger from key to key and type in words this way.
 **You can see the keyboard in action in the image below**
+
 <img width="640" height="1024" alt="75157" src="https://github.com/user-attachments/assets/97719d33-9e02-4f64-8e92-6a931305f72d" />
+
 ***
+
 # How to disable AppDock Keyboard
 If you, for any reason, don't want to use AppDock Keyboard, just go to Settings->Other->Disable AppDock Keyboard
 See ->Settings
